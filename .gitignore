@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.jsonl
+searcher_progress.json
+searcher_config.json
+capture_config.ini
