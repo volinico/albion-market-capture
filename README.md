@@ -59,6 +59,18 @@ Albion Online uses Photon Protocol 16 over **UDP port 5056**. Market orders are 
 4. Detects the current city from `LocationId` fields and zone-change events
 5. Publishes decoded orders to the configured backend
 
+## Community & ecosystem
+
+This project is part of the Albion Online data community ecosystem, which has been active for over 8 years. It is compatible with and contributes data to the [Albion Data Project](https://www.albion-online-data.com/), a community-maintained market price API used by thousands of players daily across dozens of third-party tools and websites.
+
+The protocol implementation follows the same approach as [albiondata-client](https://github.com/ao-data/albiondata-client), the reference open-source client for Albion market data capture.
+
+Albion Online has over 1 million registered players. Market data tools are a core part of the game's ecosystem, actively discussed on [r/albiononline](https://www.reddit.com/r/albiononline/) (100k+ members) and the official Albion Online forums.
+
+## Code signing
+
+The distributed `.exe` is code-signed through the [SignPath Foundation](https://signpath.org/) free code signing program for open-source projects.
+
 ## Credits
 
 - Protocol research: [albiondata-client](https://github.com/ao-data/albiondata-client)
